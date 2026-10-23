@@ -25,18 +25,17 @@
       "description": "Block connections without SNI (unknown domain)."
     },
     {
-      "active": true,
+      "active": true,  
       "match": {
         "type": "domain_in_file",
-        "expression": "https://threatfox.abuse.ch/downloads/threatfox.rpz",
-        "format": "rpz",
-        "gzip": false,
+        "expression": "https://netapi.com/zf-api/f/compromised/domains/live/",
+        "format": "domainlist",
         "reload": 3600
-      },
+    },
       "action": {
         "type": "block"
       },
-      "description": "Block traffic to malicious domains"
+      "description": "Block traffic to compromised websites"
     },
     {
       "active": true,
