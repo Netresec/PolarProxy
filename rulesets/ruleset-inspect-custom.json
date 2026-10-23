@@ -143,16 +143,15 @@
       "active": true,
       "match": {
         "type": "domain_in_file",
-        "expression": "https://threatfox.abuse.ch/downloads/threatfox.rpz",
-        "format": "rpz",
-        "gzip": false,
+        "expression": "https://netapi.com/zf-api/f/compromised/domains/live/",
+        "format": "domainlist",
         "reload": 3600
-      },
+    },
       "action": {
         "type": "inspect",
         "throttle": "10k"
       },
-      "description": "Inspect traffic to malicious domains and throttle bandwidth to 10kB/s"
+      "description": "Inspect traffic to potentially compromised websites and throttle bandwidth to 10kB/s"
     },
     {
       "active": true,
