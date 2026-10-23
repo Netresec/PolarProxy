@@ -1,6 +1,6 @@
 {
   "name": "inspect-custom Demo Ruleset",
-  "version": "1.0",
+  "version": "1.1",
   "description": "TLS proxy ruleset that inspects interesting, odd or malicious traffic.",
   "rules": [
     {
